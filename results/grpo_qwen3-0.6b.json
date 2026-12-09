@@ -1,0 +1,528 @@
+{
+ "args": {
+  "model": "qwen3-0.6b",
+  "quant": null,
+  "adapter": "checkpoints/sft_qwen3-0.6b.pt",
+  "g": 4,
+  "prompts": 8,
+  "lr": 5e-05,
+  "epochs": 1,
+  "max_new_tokens": 192,
+  "evals_per_epoch": 3,
+  "no_eval": true,
+  "limit": null,
+  "hard_only": "data/dpo_pairs.jsonl",
+  "dev_limit": null,
+  "name": null,
+  "seed": 0,
+  "mem_fraction": 0.75
+ },
+ "steps": [
+  {
+   "step": 1,
+   "reward": 0.46875,
+   "informative": 5,
+   "grad_norm": 0.12723924219608307,
+   "reward_by_label": {
+    "SUPPORT": 0.55,
+    "CONTRADICT": 0.3333333333333333
+   }
+  },
+  {
+   "step": 2,
+   "reward": 0.625,
+   "informative": 4,
+   "grad_norm": 0.21133914589881897,
+   "reward_by_label": {
+    "CONTRADICT": 0.375,
+    "SUPPORT": 0.65,
+    "NOT ENOUGH INFO": 1.0
+   }
+  },
+  {
+   "step": 3,
+   "reward": 0.53125,
+   "informative": 3,
+   "grad_norm": 0.22616475820541382,
+   "reward_by_label": {
+    "SUPPORT": 0.85,
+    "CONTRADICT": 0.0
+   }
+  },
+  {
+   "step": 4,
+   "reward": 0.75,
+   "informative": 2,
+   "grad_norm": 0.41261857748031616,
+   "reward_by_label": {
+    "SUPPORT": 0.9583333333333334,
+    "CONTRADICT": 0.0,
+    "NOT ENOUGH INFO": 0.25
+   }
+  },
+  {
+   "step": 5,
+   "reward": 0.46875,
+   "informative": 1,
+   "grad_norm": 0.1443432867527008,
+   "reward_by_label": {
+    "CONTRADICT": 0.15,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "step": 6,
+   "reward": 0.53125,
+   "informative": 1,
+   "grad_norm": 0.1409008502960205,
+   "reward_by_label": {
+    "CONTRADICT": 0.0625,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "step": 7,
+   "reward": 0.625,
+   "informative": 0,
+   "grad_norm": 0.0,
+   "reward_by_label": {
+    "SUPPORT": 1.0,
+    "CONTRADICT": 0.0
+   }
+  },
+  {
+   "step": 8,
+   "reward": 0.28125,
+   "informative": 1,
+   "grad_norm": 0.294414222240448,
+   "reward_by_label": {
+    "SUPPORT": 0.6666666666666666,
+    "CONTRADICT": 0.05
+   }
+  },
+  {
+   "step": 9,
+   "reward": 0.5,
+   "informative": 2,
+   "grad_norm": 0.25277820229530334,
+   "reward_by_label": {
+    "SUPPORT": 0.75,
+    "CONTRADICT": 0.08333333333333333
+   }
+  },
+  {
+   "step": 10,
+   "reward": 0.59375,
+   "informative": 3,
+   "grad_norm": 0.12657824158668518,
+   "reward_by_label": {
+    "SUPPORT": 0.875,
+    "CONTRADICT": 0.16666666666666666,
+    "NOT ENOUGH INFO": 0.75
+   }
+  },
+  {
+   "step": 11,
+   "reward": 0.5,
+   "informative": 2,
+   "grad_norm": 0.23162131011486053,
+   "reward_by_label": {
+    "SUPPORT": 0.6666666666666666,
+    "CONTRADICT": 0.0
+   }
+  },
+  {
+   "step": 12,
+   "reward": 0.59375,
+   "informative": 4,
+   "grad_norm": 0.15022151172161102,
+   "reward_by_label": {
+    "NOT ENOUGH INFO": 0.3333333333333333,
+    "SUPPORT": 0.8125,
+    "CONTRADICT": 0.5
+   }
+  },
+  {
+   "step": 13,
+   "reward": 0.53125,
+   "informative": 3,
+   "grad_norm": 0.3002755641937256,
+   "reward_by_label": {
+    "SUPPORT": 0.625,
+    "CONTRADICT": 0.25
+   }
+  },
+  {
+   "step": 14,
+   "reward": 0.625,
+   "informative": 3,
+   "grad_norm": 0.21641266345977783,
+   "reward_by_label": {
+    "SUPPORT": 0.9,
+    "CONTRADICT": 0.25,
+    "NOT ENOUGH INFO": 0.0
+   }
+  },
+  {
+   "step": 15,
+   "reward": 0.46875,
+   "informative": 3,
+   "grad_norm": 0.1969723105430603,
+   "reward_by_label": {
+    "SUPPORT": 0.65,
+    "CONTRADICT": 0.0,
+    "NOT ENOUGH INFO": 0.5
+   }
+  },
+  {
+   "step": 16,
+   "reward": 0.5625,
+   "informative": 4,
+   "grad_norm": 0.2448899745941162,
+   "reward_by_label": {
+    "SUPPORT": 0.8,
+    "CONTRADICT": 0.16666666666666666
+   }
+  },
+  {
+   "step": 17,
+   "reward": 0.4375,
+   "informative": 4,
+   "grad_norm": 0.18315255641937256,
+   "reward_by_label": {
+    "SUPPORT": 0.6666666666666666,
+    "CONTRADICT": 0.3
+   }
+  },
+  {
+   "step": 18,
+   "reward": 0.625,
+   "informative": 4,
+   "grad_norm": 0.17442496120929718,
+   "reward_by_label": {
+    "CONTRADICT": 0.4166666666666667,
+    "SUPPORT": 0.75
+   }
+  },
+  {
+   "step": 19,
+   "reward": 0.25,
+   "informative": 3,
+   "grad_norm": 0.217489555478096,
+   "reward_by_label": {
+    "CONTRADICT": 0.125,
+    "SUPPORT": 0.625
+   }
+  },
+  {
+   "step": 20,
+   "reward": 0.53125,
+   "informative": 2,
+   "grad_norm": 0.1825212985277176,
+   "reward_by_label": {
+    "SUPPORT": 0.875,
+    "CONTRADICT": 0.1875
+   }
+  },
+  {
+   "step": 21,
+   "reward": 0.625,
+   "informative": 2,
+   "grad_norm": 0.23656156659126282,
+   "reward_by_label": {
+    "CONTRADICT": 0.125,
+    "NOT ENOUGH INFO": 0.375,
+    "SUPPORT": 1.0
+   }
+  },
+  {
+   "step": 22,
+   "reward": 0.625,
+   "informative": 3,
+   "grad_norm": 0.19034573435783386,
+   "reward_by_label": {
+    "CONTRADICT": 0.3125,
+    "SUPPORT": 0.9375
+   }
+  },
+  {
+   "step": 23,
+   "reward": 0.21875,
+   "informative": 3,
+   "grad_norm": 0.24316909909248352,
+   "reward_by_label": {
+    "CONTRADICT": 0.0,
+    "SUPPORT": 0.4375
+   }
+  },
+  {
+   "step": 24,
+   "reward": 0.875,
+   "informative": 3,
+   "grad_norm": 0.2578563988208771,
+   "reward_by_label": {
+    "SUPPORT": 0.9166666666666666,
+    "CONTRADICT": 0.75
+   }
+  },
+  {
+   "step": 25,
+   "reward": 0.6875,
+   "informative": 1,
+   "grad_norm": 1.1273365020751953,
+   "reward_by_label": {
+    "CONTRADICT": 0.6,
+    "SUPPORT": 1.0,
+    "NOT ENOUGH INFO": 0.5
+   }
+  },
+  {
+   "step": 26,
+   "reward": 0.65625,
+   "informative": 5,
+   "grad_norm": 0.1652771234512329,
+   "reward_by_label": {
+    "SUPPORT": 0.625,
+    "CONTRADICT": 0.5833333333333334,
+    "NOT ENOUGH INFO": 1.0
+   }
+  },
+  {
+   "step": 27,
+   "reward": 0.6875,
+   "informative": 6,
+   "grad_norm": 0.16301468014717102,
+   "reward_by_label": {
+    "CONTRADICT": 0.5,
+    "SUPPORT": 0.75
+   }
+  },
+  {
+   "step": 28,
+   "reward": 0.59375,
+   "informative": 3,
+   "grad_norm": 0.3879804015159607,
+   "reward_by_label": {
+    "SUPPORT": 1.0,
+    "CONTRADICT": 0.1875
+   }
+  },
+  {
+   "step": 29,
+   "reward": 0.46875,
+   "informative": 3,
+   "grad_norm": 0.2155514359474182,
+   "reward_by_label": {
+    "SUPPORT": 0.5,
+    "CONTRADICT": 0.4375
+   }
+  },
+  {
+   "step": 30,
+   "reward": 0.75,
+   "informative": 5,
+   "grad_norm": 0.17658396065235138,
+   "reward_by_label": {
+    "SUPPORT": 0.75,
+    "CONTRADICT": 0.75
+   }
+  },
+  {
+   "step": 31,
+   "reward": 0.625,
+   "informative": 5,
+   "grad_norm": 0.21307094395160675,
+   "reward_by_label": {
+    "SUPPORT": 0.8,
+    "CONTRADICT": 0.375,
+    "NOT ENOUGH INFO": 0.25
+   }
+  },
+  {
+   "step": 32,
+   "reward": 0.6875,
+   "informative": 4,
+   "grad_norm": 0.3358398377895355,
+   "reward_by_label": {
+    "SUPPORT": 0.6,
+    "CONTRADICT": 0.8333333333333334
+   }
+  },
+  {
+   "step": 33,
+   "reward": 0.5,
+   "informative": 2,
+   "grad_norm": 0.5157268643379211,
+   "reward_by_label": {
+    "SUPPORT": 1.0,
+    "NOT ENOUGH INFO": 1.0,
+    "CONTRADICT": 0.2
+   }
+  },
+  {
+   "step": 34,
+   "reward": 0.8125,
+   "informative": 2,
+   "grad_norm": 0.18394839763641357,
+   "reward_by_label": {
+    "CONTRADICT": 0.6875,
+    "SUPPORT": 0.9375
+   }
+  },
+  {
+   "step": 35,
+   "reward": 0.4375,
+   "informative": 3,
+   "grad_norm": 0.21698924899101257,
+   "reward_by_label": {
+    "SUPPORT": 0.5,
+    "CONTRADICT": 0.375
+   }
+  },
+  {
+   "step": 36,
+   "reward": 0.5,
+   "informative": 6,
+   "grad_norm": 0.27822598814964294,
+   "reward_by_label": {
+    "CONTRADICT": 0.5,
+    "SUPPORT": 0.5,
+    "NOT ENOUGH INFO": 0.5
+   }
+  },
+  {
+   "step": 37,
+   "reward": 0.375,
+   "informative": 2,
+   "grad_norm": 0.23759868741035461,
+   "reward_by_label": {
+    "CONTRADICT": 0.08333333333333333,
+    "SUPPORT": 0.55
+   }
+  },
+  {
+   "step": 38,
+   "reward": 0.5625,
+   "informative": 5,
+   "grad_norm": 0.19471575319766998,
+   "reward_by_label": {
+    "SUPPORT": 0.5714285714285714,
+    "NOT ENOUGH INFO": 0.5
+   }
+  },
+  {
+   "step": 39,
+   "reward": 0.78125,
+   "informative": 4,
+   "grad_norm": 0.21580450236797333,
+   "reward_by_label": {
+    "SUPPORT": 0.6875,
+    "CONTRADICT": 0.9166666666666666,
+    "NOT ENOUGH INFO": 0.75
+   }
+  },
+  {
+   "step": 40,
+   "reward": 0.625,
+   "informative": 2,
+   "grad_norm": 1.0098239183425903,
+   "reward_by_label": {
+    "NOT ENOUGH INFO": 0.25,
+    "SUPPORT": 0.6785714285714286
+   }
+  },
+  {
+   "step": 41,
+   "reward": 0.75,
+   "informative": 3,
+   "grad_norm": 0.3081616461277008,
+   "reward_by_label": {
+    "SUPPORT": 0.8571428571428571,
+    "CONTRADICT": 0.0
+   }
+  },
+  {
+   "step": 42,
+   "reward": 0.75,
+   "informative": 5,
+   "grad_norm": 0.2344648540019989,
+   "reward_by_label": {
+    "SUPPORT": 0.625,
+    "CONTRADICT": 0.875
+   }
+  },
+  {
+   "step": 43,
+   "reward": 0.6875,
+   "informative": 2,
+   "grad_norm": 0.25121769309043884,
+   "reward_by_label": {
+    "SUPPORT": 0.7916666666666666,
+    "CONTRADICT": 0.375
+   }
+  },
+  {
+   "step": 44,
+   "reward": 0.53125,
+   "informative": 4,
+   "grad_norm": 0.3473515212535858,
+   "reward_by_label": {
+    "CONTRADICT": 0.5,
+    "SUPPORT": 0.6875,
+    "NOT ENOUGH INFO": 0.0
+   }
+  },
+  {
+   "step": 45,
+   "reward": 0.75,
+   "informative": 2,
+   "grad_norm": 0.44883307814598083,
+   "reward_by_label": {
+    "SUPPORT": 0.6,
+    "CONTRADICT": 1.0
+   }
+  },
+  {
+   "step": 46,
+   "reward": 0.84375,
+   "informative": 1,
+   "grad_norm": 0.5657023787498474,
+   "reward_by_label": {
+    "NOT ENOUGH INFO": 0.0,
+    "SUPPORT": 0.9642857142857143
+   }
+  },
+  {
+   "step": 47,
+   "reward": 0.59375,
+   "informative": 3,
+   "grad_norm": 0.5800766348838806,
+   "reward_by_label": {
+    "CONTRADICT": 0.0,
+    "SUPPORT": 0.625,
+    "NOT ENOUGH INFO": 1.0
+   }
+  },
+  {
+   "step": 48,
+   "reward": 0.5625,
+   "informative": 5,
+   "grad_norm": 0.2038678228855133,
+   "reward_by_label": {
+    "SUPPORT": 0.3333333333333333,
+    "CONTRADICT": 0.6875,
+    "NOT ENOUGH INFO": 0.75
+   }
+  },
+  {
+   "step": 49,
+   "reward": 0.75,
+   "informative": 2,
+   "grad_norm": 0.40665408968925476,
+   "reward_by_label": {
+    "SUPPORT": 0.75
+   }
+  }
+ ],
+ "evals": []
+}
